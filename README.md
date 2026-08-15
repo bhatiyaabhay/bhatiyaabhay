@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi, I'm Abhay 👋
+
+Data & backend enthusiast focused on distributed systems and cloud computing.
+Currently deep in PySpark, lazy evaluation, and distributed computing fundamentals.
+
+## 🔧 Currently exploring
+- PySpark & Spark internals
+- Big Data / distributed computing fundamentals
+- basic sql knowledge
+- beginer in powerbi
 
 <!--
 **bhatiyaabhay/bhatiyaabhay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
