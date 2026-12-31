@@ -1,54 +1,29 @@
 # Hi, I'm Abhay 👋
 
-🎓 B.Tech Computer Science student at ADGIPS, IP University
+🎓 Third-year B.Tech Computer Science student at ADGIPS, IP University
 
-I'm building my skills in **Python, SQL and Data Analytics** through structured learning.
+Aspiring Data Analyst with SQL, Power BI and Python skills. Open to internships.
+
+## 🚀 Data Projects
+
+- [Quick-Commerce SQL Analytics](https://github.com/bhatiyaabhay/quick-commerce-sql-analytics): SQL Server analysis of about 100,000 orders
+- [Power BI Dashboards](https://github.com/bhatiyaabhay/power-bi-projects): Sales, Insurance and UPI (course-based)
+- [LEGO Dataset Analysis](https://github.com/bhatiyaabhay/lego-dataset-analysis): Python, Pandas, Matplotlib
+
+## 🐍 Python Projects
+
+- Flask web apps with SQLite
+- Flash Card App
+- Quiz Game
 
 ## 🔧 Skills
 
-- Python
-- SQL
-- Data Analysis
-- Flask
-- SQLite
+SQL (T-SQL) · Power BI · Python (Pandas, Matplotlib) · Flask · SQLite
 
 ## 📚 Currently Learning
 
-- Data Analytics
-- Python
-- SQL
-- Power BI
-- Statistics
+Statistics · Excel · Data Analyst Bootcamp (Krish Naik) · 100 Days of Code (Angela Yu)
 
-## 🚀 Projects
+## 📫 Contact
 
-- Flash Card App — Python, Tkinter, CSV
-- Quiz Game — Python, OOP
-- Coffee Machine Simulation — Python
-- Flask Web Apps — Flask, SQLite
-- Turtle Crossing Game — Python
-- Hangman — Python
-
-## 📖 Courses
-
-- 100 Days of Code: The Complete Python Pro Bootcamp — Angela Yu(78 day)
-- Complete Data Analyst Bootcamp: Basics to Advanced — Krish Naik(progress)
-
-## 🎯 Career Interests
-
-Data Analytics · Python Development
-
-<!--
-**bhatiyaabhay/bhatiyaabhay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://linkedin.com/in/abhay-bhatiya) · abhaybhatiya1520@gmail.com
